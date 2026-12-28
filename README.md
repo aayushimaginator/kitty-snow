@@ -1,6 +1,6 @@
 # kitty-snow
 
-Falling snow and a theme-coloured blaze cursor trail for kitty.
+Falling snow and a theme-coloured blaze cursor trail for kitty because claude looked good in it.
 
 ![demo](demo.gif)
 
@@ -33,6 +33,6 @@ Ubuntu 26.04.1, niri 26.04, Intel Core Ultra 5 125U (integrated graphics), 1920x
 
 `cursor-trail-blaze.slang` is modified from the shader shipped with [kitty](https://github.com/kovidgoyal/kitty), itself a port of a [gist by chardskarth](https://gist.github.com/chardskarth/95874c54e29da6b5a36ab7b50ae2d088).
 
-Written with help from Claude and Qwen.
+Written with help from Claude and Qwen but mostly self configured.
 
 GPL-3.0, see [LICENSE](LICENSE).
