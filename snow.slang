@@ -1,6 +1,8 @@
 #language slang 2026
 import kitty_custom_shader_types;
 
+static const float SWIRL = 0.0;
+
 float hash(float2 p) {
     return frac(sin(dot(p, float2(127.1, 311.7))) * 43758.5453);
 }
@@ -18,7 +20,7 @@ public float4 fragment_main(float4 color, KittyTextures t, KittyCustomShaderData
         float2 p = t.pos * size;
         float2 away = p - d.mouse_pos.xy * size;
         float gap = max(length(away), 1.0);
-        p -= float2(-away.y, away.x) / gap * 40.0 * (1.0 - smoothstep(0.0, 150.0, gap));
+        p -= float2(-away.y, away.x) / gap * SWIRL * (1.0 - smoothstep(0.0, 150.0, gap));
         p.y += time * (15.0 + n * 12.0);
         p.x += sin(time * 0.5 + n) * 15.0;
         float2 id = floor(p / cell);

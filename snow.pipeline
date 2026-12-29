@@ -1,6 +1,7 @@
 startgroup
     animation_start os-window-focus-in
     animation_stop os-window-focus-out
+    var float SWIRL = 0.0
     shaders snow
 endgroup
 

@@ -53,7 +53,7 @@ Restart kitty after a change.
 | Opacity | `snow * 0.5` | 0 to 1 |
 | Dark limit | `0.02, 0.12` | Raise to snow over brighter areas |
 | Tint | `d.cursor_color.rgb, 0.5` | 0 is white, 1 is cursor colour |
-| Swirl strength | `* 40.0 *` | Negative reverses, 0 disables |
+| Swirl strength | `SWIRL = 0.0` in `snow.pipeline` | 0 is off, 40 is on, negative reverses |
 | Swirl reach | `150.0` | Radius in pixels |
 
 ### `snow.pipeline`
