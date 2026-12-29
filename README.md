@@ -7,7 +7,7 @@ Falling snow and a theme-coloured blaze cursor trail for kitty because claude lo
 ## Features
 
 - Three layers of snow, drawn only over dark areas
-- Mouse swirl: flakes spiral around your pointer
+- Optional mouse swirl: flakes spiral around your pointer
 - Blaze cursor trail
 - Colours follow the kitty theme (tested with DankMaterialShell)
 - Snow pauses when kitty is unfocused
@@ -35,6 +35,10 @@ printf '\ncursor_trail 1\n' >> ~/.config/kitty/kitty.conf
 ```
 
 Restart kitty.
+
+## Mouse swirl (optional)
+
+Off by default. Set `var float SWIRL = 40.0` in `snow.pipeline`, copy it to `~/.config/kitty/shaders/`, then restart kitty.
 
 ## Tuning
 
