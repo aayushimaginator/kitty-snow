@@ -16,6 +16,9 @@ public float4 fragment_main(float4 color, KittyTextures t, KittyCustomShaderData
         float n = float(i);
         float cell = 30.0 + n * 20.0;
         float2 p = t.pos * size;
+        float2 away = p - d.mouse_pos.xy * size;
+        float gap = max(length(away), 1.0);
+        p -= float2(-away.y, away.x) / gap * 40.0 * (1.0 - smoothstep(0.0, 150.0, gap));
         p.y += time * (15.0 + n * 12.0);
         p.x += sin(time * 0.5 + n) * 15.0;
         float2 id = floor(p / cell);

@@ -7,6 +7,7 @@ Falling snow and a theme-coloured blaze cursor trail for kitty because claude lo
 ## Features
 
 - Three layers of snow, drawn only over dark areas
+- Mouse swirl: flakes spiral around your pointer
 - Blaze cursor trail
 - Colours follow the kitty theme (tested with DankMaterialShell)
 - Pauses when kitty is unfocused or idle
