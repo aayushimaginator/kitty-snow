@@ -7,24 +7,6 @@ endgroup
 startgroup
     animation_start cursor-trail-move
     animation_stop cursor-trail-stop
-    var float4 TRAIL_COLOR = float4(1, 1, 1, 1)
-    var float4 TRAIL_COLOR_ACCENT = float4(0.5, 0.7, 1, 1)
-    var float DURATION = 0.8
-    animation_step 16
-    var float DURATION = 0.5
-    animation_step 6
-    var float DURATION = 0.75
-    animation_step 16
-    var float DURATION = 0.5
-    animation_step 16
-    var float DURATION = 0.5
-    animation_step 16
-    var float DURATION = 0.5
-    animation_step 16
-    var float DURATION = 0.5
-    animation_step 16
-    var float DURATION = 0.8
-    animation_step 16
     var float DURATION = 0.3
     animation_step 16
     shaders cursor-trail-blaze
